@@ -40,4 +40,6 @@ print(a.reshape(4, 3, 2))
 
 # Question 10
 a = np.arange(1, 25).reshape(2, 3, 4)
-print(a)
+print(a)     # 2 classes
+# Har class mein 3 students
+# Har student ke 4 subjects 

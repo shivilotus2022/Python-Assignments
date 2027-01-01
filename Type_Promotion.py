@@ -37,13 +37,13 @@ print(b.dtype)
 # Question 8
 a = np.array([10, 20.5, 30])
 print(a)
-print(a.dtype)
+print(a.dtype)   # Float dtype decimal values ko store karta hai.
 
 
 # Question 9
 a = np.array([5, 10, 15.25, 20])
 print(a)
-print(a.dtype)
+print(a.dtype)   
 
 
 # Question 10
